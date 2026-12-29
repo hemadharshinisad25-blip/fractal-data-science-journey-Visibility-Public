@@ -29,3 +29,24 @@ Next Steps
 - Practise variables and input/output.
 - Solve conditional and loop exercises.
 - Continue documenting learning progress.
+- Baseline Results
+
+Python
+
+- Practised basic data types.
+- Completed 5 beginner practice questions.
+- Practice score: 5/5 (assisted practice).
+
+Logic
+
+- Baseline assessment: Pending.
+
+Data Literacy
+
+- Baseline assessment: Pending.
+
+Environment
+
+- Device used: Mobile phone.
+- Python installation: Pending.
+- GitHub repository: Created.
